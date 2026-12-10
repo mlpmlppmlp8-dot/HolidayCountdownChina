@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1280" height="760" fill="#F7F7F5"/>
+
+  <!-- Top Navigation Bar (3-Zone Contract) -->
+  <rect width="1280" height="60" fill="#F7F7F5"/>
+  <line x1="0" y1="60" x2="1280" y2="60" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="80" y="37" class="sans" font-size="18" font-weight="800" fill="#111315">假刻</text>
+  <g class="sans" font-size="13" font-weight="500" fill="#52525B">
+    <text x="480" y="36" fill="#111315">倒计时</text>
+    <text x="556" y="36">节假日表</text>
+    <text x="646" y="36">拼假攻略</text>
+    <text x="736" y="36">调休日历</text>
+  </g>
+  <rect x="1084" y="14" width="116" height="32" fill="#C82820"/>
+  <text x="1142" y="35" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFFFFF">导出日历 .ics</text>
+
+  <!-- Sub-toolbar -->
+  <text x="80" y="96" class="mono" font-size="12" fill="#71717A">北京时间 2026年12月10日 · 周四 · 中国法定节假日倒计时</text>
+  <g transform="translate(886, 78)">
+    <rect x="0" y="0" width="84" height="26" fill="#18181B"/>
+    <text x="42" y="17" text-anchor="middle" class="sans" font-size="11" fill="#FFFFFF">毫秒精度 开</text>
+    <rect x="92" y="0" width="72" height="26" fill="#FFFFFF" stroke="#E4E4E7"/>
+    <text x="128" y="17" text-anchor="middle" class="sans" font-size="11" fill="#3F3F46">分享海报</text>
+    <rect x="172" y="0" width="72" height="26" fill="#FFFFFF" stroke="#E4E4E7"/>
+    <text x="208" y="17" text-anchor="middle" class="sans" font-size="11" fill="#3F3F46">沉浸全屏</text>
+    <rect x="252" y="0" width="62" height="26" fill="#FFFFFF" stroke="#E4E4E7"/>
+    <text x="283" y="17" text-anchor="middle" class="sans" font-size="11" fill="#3F3F46">静夜</text>
+  </g>
+
+  <!-- Hero Main Card -->
+  <rect x="80" y="118" width="1120" height="444" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Subtle Ink Horizon Art -->
+  <path d="M81 561 L81 478 C290 442, 470 502, 680 460 C890 418, 1040 486, 1199 452 L1199 561 Z" fill="#111315" fill-opacity="0.035"/>
+  <path d="M81 561 L81 510 C340 492, 560 532, 820 498 C1000 475, 1110 515, 1199 494 L1199 561 Z" fill="#111315" fill-opacity="0.045"/>
+  <circle cx="786" cy="212" r="14" fill="#C82820" fill-opacity="0.82"/>
+  <rect x="81" y="119" width="760" height="442" fill="url(#bgGrad)"/>
+
+  <!-- Left 8 Cols -->
+  <text x="124" y="166" class="sans" font-size="14" font-weight="500" fill="#71717A">距离下一个法定节假日 · 2027 年 元旦</text>
+  <text x="124" y="220" class="sans" font-size="44" font-weight="800" fill="#111315">2027 元旦</text>
+  <text x="124" y="254" class="sans" font-size="14" fill="#52525B">
+    <tspan class="mono" font-weight="600">1月1日 – 1月3日</tspan>
+    <tspan fill="#D4D4D8">  ·  </tspan>
+    <tspan>连休 3 天（法定 1 天）</tspan>
+    <tspan fill="#D4D4D8">  ·  </tspan>
+    <tspan fill="#0F766E" font-weight="600">免调休补班</tspan>
+  </text>
+
+  <!-- Giant Odometer Digits -->
+  <g transform="translate(124, 376)">
+    <text x="0" y="0" class="mono" font-size="82" font-weight="700" fill="#C82820">21</text>
+    <text x="0" y="26" class="sans" font-size="12" fill="#71717A">天 · Days</text>
+
+    <text x="112" y="-10" class="mono" font-size="56" font-weight="300" fill="#D4D4D8">:</text>
+
+    <text x="148" y="0" class="mono" font-size="82" font-weight="700" fill="#111315">10</text>
+    <text x="148" y="26" class="sans" font-size="12" fill="#71717A">时 · Hours</text>
+
+    <text x="260" y="-10" class="mono" font-size="56" font-weight="300" fill="#D4D4D8">:</text>
+
+    <text x="296" y="0" class="mono" font-size="82" font-weight="700" fill="#111315">17</text>
+    <text x="296" y="26" class="sans" font-size="12" fill="#71717A">分 · Mins</text>
+
+    <text x="408" y="-10" class="mono" font-size="56" font-weight="300" fill="#D4D4D8">:</text>
+
+    <text x="444" y="0" class="mono" font-size="82" font-weight="700" fill="#111315">53</text>
+    <text x="548" y="-4" class="mono" font-size="28" font-weight="500" fill="#A1A1AA">.42</text>
+    <text x="444" y="26" class="sans" font-size="12" fill="#71717A">秒 · Secs</text>
+
+    <!-- 1s Sweep Bar -->
+    <rect x="0" y="54" width="580" height="2.5" fill="#E4E4E7"/>
+    <rect x="0" y="54" width="336" height="2.5" fill="#C82820"/>
+  </g>
+
+  <!-- Hero Footer -->
+  <line x1="124" y1="496" x2="812" y2="496" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="124" y="528" class="sans" font-size="12" fill="#71717A">2027 开年首假 · 周五至周日免调休 · 2027 法定新规推演</text>
+  <rect x="658" y="510" width="72" height="28" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="694" y="528" text-anchor="middle" class="sans" font-size="12" fill="#3F3F46">上一个</text>
+  <rect x="740" y="510" width="72" height="28" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="776" y="528" text-anchor="middle" class="sans" font-size="12" fill="#3F3F46">下一个</text>
+
+  <!-- Right 4 Cols Divider & Queue -->
+  <line x1="846" y1="150" x2="846" y2="532" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="878" y="166" class="sans" font-size="12" font-weight="600" fill="#71717A">近期节假日队列</text>
+  <text x="1156" y="166" text-anchor="end" class="sans" font-size="12" fill="#71717A">全部日程 →</text>
+
+  <g transform="translate(878, 196)">
+    <!-- Row 1 (Active) -->
+    <text x="0" y="16" class="sans" font-size="14" font-weight="700" fill="#C82820">2027 元旦</text>
+    <text x="86" y="16" class="sans" font-size="12" fill="#A1A1AA">3天</text>
+    <text x="0" y="34" class="mono" font-size="11" fill="#71717A">1月1日 – 1月3日</text>
+    <text x="278" y="24" text-anchor="end" class="mono" font-size="18" font-weight="700" fill="#C82820">22<tspan font-size="11" font-weight="400" fill="#71717A"> 天</tspan></text>
+    <line x1="0" y1="50" x2="278" y2="50" stroke="#F4F4F5"/>
+
+    <!-- Row 2 -->
+    <text x="0" y="74" class="sans" font-size="14" font-weight="600" fill="#18181B">2027 春节</text>
+    <text x="86" y="74" class="sans" font-size="12" fill="#A1A1AA">8天</text>
+    <text x="0" y="92" class="mono" font-size="11" fill="#71717A">2月5日 – 2月12日</text>
+    <text x="278" y="82" text-anchor="end" class="mono" font-size="18" font-weight="700" fill="#18181B">57<tspan font-size="11" font-weight="400" fill="#71717A"> 天</tspan></text>
+    <line x1="0" y1="108" x2="278" y2="108" stroke="#F4F4F5"/>
+
+    <!-- Row 3 -->
+    <text x="0" y="132" class="sans" font-size="14" font-weight="600" fill="#18181B">2027 清明节</text>
+    <text x="98" y="132" class="sans" font-size="12" fill="#A1A1AA">3天</text>
+    <text x="0" y="150" class="mono" font-size="11" fill="#71717A">4月3日 – 4月5日</text>
+    <text x="278" y="140" text-anchor="end" class="mono" font-size="18" font-weight="700" fill="#18181B">114<tspan font-size="11" font-weight="400" fill="#71717A"> 天</tspan></text>
+    <line x1="0" y1="166" x2="278" y2="166" stroke="#F4F4F5"/>
+
+    <!-- Row 4 -->
+    <text x="0" y="190" class="sans" font-size="14" font-weight="600" fill="#18181B">2027 劳动节</text>
+    <text x="98" y="190" class="sans" font-size="12" fill="#A1A1AA">5天</text>
+    <text x="0" y="208" class="mono" font-size="11" fill="#71717A">5月1日 – 5月5日</text>
+    <text x="278" y="198" text-anchor="end" class="mono" font-size="18" font-weight="700" fill="#18181B">142<tspan font-size="11" font-weight="400" fill="#71717A"> 天</tspan></text>
+    <line x1="0" y1="224" x2="278" y2="224" stroke="#E4E4E7"/>
+
+    <!-- Bridge Tip -->
+    <text x="0" y="250" class="sans" font-size="12" font-weight="600" fill="#0F766E">本假拼假推荐 · 性价比 2.3×</text>
+    <text x="0" y="272" class="sans" font-size="12" fill="#52525B">12月28日–31日请 4 天年假，拼出 9 天跨年长假</text>
+  </g>
+
+  <!-- 4-Column WorkPulse KPI Strip -->
+  <rect x="80" y="586" width="1120" height="108" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="360" y1="586" x2="360" y2="694" stroke="#E4E4E7"/>
+  <line x1="640" y1="586" x2="640" y2="694" stroke="#E4E4E7"/>
+  <line x1="920" y1="586" x2="920" y2="694" stroke="#E4E4E7"/>
+
+  <g class="sans" font-size="12" fill="#71717A">
+    <text x="104" y="618">下班倒计时</text>
+    <text x="336" y="618" text-anchor="end">距离 18:00 下班</text>
+    <text x="104" y="662" class="mono" font-size="26" font-weight="700" fill="#111315">04:17:53</text>
+
+    <text x="384" y="618">下个休息日</text>
+    <text x="616" y="618" text-anchor="end">距离下个休息日</text>
+    <text x="384" y="662" class="mono" font-size="26" font-weight="700" fill="#111315">1天 04:17:53</text>
+
+    <text x="664" y="618">发薪日</text>
+    <text x="896" y="618" text-anchor="end">每月 15 日 · 12月15日</text>
+    <text x="664" y="662" class="mono" font-size="26" font-weight="700" fill="#111315">5 <tspan class="sans" font-size="14" font-weight="400" fill="#71717A">天</tspan></text>
+
+    <text x="944" y="618">2026 年进度</text>
+    <text x="1176" y="618" text-anchor="end" fill="#52525B">自定义时间</text>
+    <text x="944" y="662" class="mono" font-size="26" font-weight="700" fill="#111315">94.12%</text>
+    <text x="1176" y="662" text-anchor="end" class="sans" font-size="12" fill="#71717A">今年余假 0 天</text>
+  </g>
+</svg>

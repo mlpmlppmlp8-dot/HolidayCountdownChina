@@ -1,0 +1,6 @@
+{
+  "name": "假刻 — 中国法定节假日倒计时",
+  "description": "高性能、零抖动的中国法定节假日实时倒计时神器，涵盖 2025–2028 放假与调休补班日历、年假拼假攻略、下班周末脉冲倒计时与 .ics 日历一键导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

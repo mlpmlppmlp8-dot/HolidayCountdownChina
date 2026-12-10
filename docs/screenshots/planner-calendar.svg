@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="680" fill="#F7F7F5"/>
+
+  <!-- Section Title: Bridge Leave Planner -->
+  <text x="72" y="56" class="sans" font-size="26" font-weight="800" fill="#111315">2027 拼假年假计算器</text>
+  <text x="72" y="82" class="sans" font-size="13" fill="#71717A">勾选心仪的拼假方案，自动在全年日历标注「拼」字，并同步写入导出的 .ics 日历文件。</text>
+  <text x="1208" y="68" text-anchor="end" class="mono" font-size="13" fill="#52525B">
+    已规划 <tspan font-weight="700" fill="#111315">3</tspan> 天 / <tspan fill="#0F766E" font-weight="600">剩余年假 2 天</tspan> · 共获 <tspan fill="#C82820" font-weight="700">20</tspan> 天连休
+  </text>
+  <line x1="72" y1="100" x2="1208" y2="100" stroke="#E4E4E7"/>
+
+  <!-- Card 1 (Selected) -->
+  <rect x="72" y="122" width="364" height="218" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="96" y="156" class="sans" font-size="16" font-weight="700" fill="#111315">春节 · 拼出 10 天长假</text>
+  <text x="96" y="178" class="mono" font-size="12" fill="#71717A">请 1 天年假 · <tspan fill="#0F766E" font-weight="700">性价比 10.0×</tspan></text>
+  <rect x="346" y="138" width="66" height="28" fill="#0F766E"/>
+  <text x="379" y="156" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#FFFFFF">✓ 已加入</text>
+  <text x="96" y="212" class="sans" font-size="13" fill="#52525B">仅需 2月14日补班日请 1 天年假，即可连休 10 天！</text>
+  <g transform="translate(96, 240)">
+    <text x="0" y="0" class="mono" font-size="11" fill="#A1A1AA">2月5日 – 2月14日</text>
+    <g transform="translate(0, 14)" class="mono" font-size="11" text-anchor="middle">
+      <rect x="0" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="14" y="15" font-weight="700" fill="#C82820">5</text><text x="14" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="32" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="46" y="15" font-weight="700" fill="#C82820">6</text><text x="46" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="64" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="78" y="15" font-weight="700" fill="#C82820">7</text><text x="78" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="96" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="110" y="15" font-weight="700" fill="#C82820">8</text><text x="110" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="128" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="142" y="15" font-weight="700" fill="#C82820">9</text><text x="142" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="160" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="174" y="15" font-weight="700" fill="#C82820">10</text><text x="174" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="192" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="206" y="15" font-weight="700" fill="#C82820">11</text><text x="206" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="224" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="238" y="15" font-weight="700" fill="#C82820">12</text><text x="238" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="256" y="0" width="28" height="36" fill="#F4F4F5"/><text x="270" y="15" font-weight="700" fill="#52525B">13</text><text x="270" y="29" font-size="9" fill="#71717A">周</text>
+      <rect x="288" y="0" width="28" height="36" fill="#0F766E" fill-opacity="0.15"/><text x="302" y="15" font-weight="700" fill="#0F766E">14</text><text x="302" y="29" font-size="9" fill="#0F766E">拼</text>
+    </g>
+  </g>
+
+  <!-- Card 2 (Selected) -->
+  <rect x="458" y="122" width="364" height="218" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="482" y="156" class="sans" font-size="16" font-weight="700" fill="#111315">国庆节 · 拼出 10 天长假</text>
+  <text x="482" y="178" class="mono" font-size="12" fill="#71717A">请 2 天年假 · <tspan fill="#0F766E" font-weight="700">性价比 5.0×</tspan></text>
+  <rect x="732" y="138" width="66" height="28" fill="#0F766E"/>
+  <text x="765" y="156" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#FFFFFF">✓ 已加入</text>
+  <text x="482" y="212" class="sans" font-size="13" fill="#52525B">10月8日–9日请 2 天年假，直接连休 10 天！</text>
+  <g transform="translate(482, 240)">
+    <text x="0" y="0" class="mono" font-size="11" fill="#A1A1AA">10月1日 – 10月10日</text>
+    <g transform="translate(0, 14)" class="mono" font-size="11" text-anchor="middle">
+      <rect x="0" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="14" y="15" font-weight="700" fill="#C82820">1</text><text x="14" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="32" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="46" y="15" font-weight="700" fill="#C82820">2</text><text x="46" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="64" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="78" y="15" font-weight="700" fill="#C82820">3</text><text x="78" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="96" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="110" y="15" font-weight="700" fill="#C82820">4</text><text x="110" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="128" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="142" y="15" font-weight="700" fill="#C82820">5</text><text x="142" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="160" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="174" y="15" font-weight="700" fill="#C82820">6</text><text x="174" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="192" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="206" y="15" font-weight="700" fill="#C82820">7</text><text x="206" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="224" y="0" width="28" height="36" fill="#0F766E" fill-opacity="0.15"/><text x="238" y="15" font-weight="700" fill="#0F766E">8</text><text x="238" y="29" font-size="9" fill="#0F766E">拼</text>
+      <rect x="256" y="0" width="28" height="36" fill="#0F766E" fill-opacity="0.15"/><text x="270" y="15" font-weight="700" fill="#0F766E">9</text><text x="270" y="29" font-size="9" fill="#0F766E">拼</text>
+      <rect x="288" y="0" width="28" height="36" fill="#F4F4F5"/><text x="302" y="15" font-weight="700" fill="#52525B">10</text><text x="302" y="29" font-size="9" fill="#71717A">周</text>
+    </g>
+  </g>
+
+  <!-- Card 3 -->
+  <rect x="844" y="122" width="364" height="218" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="868" y="156" class="sans" font-size="16" font-weight="700" fill="#111315">劳动节 · 拼出 9 天长假</text>
+  <text x="868" y="178" class="mono" font-size="12" fill="#71717A">请 3 天年假 · <tspan fill="#0F766E" font-weight="700">性价比 3.0×</tspan></text>
+  <rect x="1116" y="138" width="68" height="28" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="1150" y="156" text-anchor="middle" class="sans" font-size="11" fill="#3F3F46">+ 加入计划</text>
+  <text x="868" y="212" class="sans" font-size="13" fill="#52525B">5月6日–8日请 3 天年假，轻松连休 9 天</text>
+  <g transform="translate(868, 240)">
+    <text x="0" y="0" class="mono" font-size="11" fill="#A1A1AA">5月1日 – 5月9日</text>
+    <g transform="translate(0, 14)" class="mono" font-size="11" text-anchor="middle">
+      <rect x="0" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="14" y="15" font-weight="700" fill="#C82820">1</text><text x="14" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="32" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="46" y="15" font-weight="700" fill="#C82820">2</text><text x="46" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="64" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="78" y="15" font-weight="700" fill="#C82820">3</text><text x="78" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="96" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="110" y="15" font-weight="700" fill="#C82820">4</text><text x="110" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="128" y="0" width="28" height="36" fill="#C82820" fill-opacity="0.12"/><text x="142" y="15" font-weight="700" fill="#C82820">5</text><text x="142" y="29" font-size="9" fill="#C82820">休</text>
+      <rect x="160" y="0" width="28" height="36" fill="#0F766E" fill-opacity="0.15"/><text x="174" y="15" font-weight="700" fill="#0F766E">6</text><text x="174" y="29" font-size="9" fill="#0F766E">拼</text>
+      <rect x="192" y="0" width="28" height="36" fill="#0F766E" fill-opacity="0.15"/><text x="206" y="15" font-weight="700" fill="#0F766E">7</text><text x="206" y="29" font-size="9" fill="#0F766E">拼</text>
+      <rect x="224" y="0" width="28" height="36" fill="#0F766E" fill-opacity="0.15"/><text x="238" y="15" font-weight="700" fill="#0F766E">8</text><text x="238" y="29" font-size="9" fill="#0F766E">拼</text>
+      <rect x="256" y="0" width="28" height="36" fill="#F4F4F5"/><text x="270" y="15" font-weight="700" fill="#52525B">9</text><text x="270" y="29" font-size="9" fill="#71717A">周</text>
+    </g>
+  </g>
+
+  <!-- Section Title: Yearly Calendar Snippet -->
+  <text x="72" y="402" class="sans" font-size="24" font-weight="800" fill="#111315">2027 全年放假与调休日历</text>
+  <text x="410" y="400" class="sans" font-size="12" fill="#52525B">
+    <tspan fill="#C82820" font-weight="700">休</tspan> 法定节假日    <tspan fill="#B45309" font-weight="700">班</tspan> 调休补班日    <tspan fill="#0F766E" font-weight="700">拼</tspan> 已选拼假年假
+  </text>
+
+  <!-- Month Mini Cards -->
+  <!-- Jan 2027 -->
+  <rect x="72" y="424" width="364" height="218" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="94" y="452" class="sans" font-size="14" font-weight="700" fill="#111315">1 月</text>
+  <text x="414" y="452" text-anchor="end" class="mono" font-size="11" fill="#A1A1AA">2027.01</text>
+  <line x1="94" y1="464" x2="414" y2="464" stroke="#F4F4F5"/>
+  <g transform="translate(94, 486)" class="mono" font-size="11" text-anchor="middle">
+    <text x="20" y="0" fill="#71717A">一</text><text x="66" y="0" fill="#71717A">二</text><text x="112" y="0" fill="#71717A">三</text><text x="158" y="0" fill="#71717A">四</text><text x="204" y="0" fill="#71717A">五</text><text x="250" y="0" fill="#A1A1AA">六</text><text x="296" y="0" fill="#A1A1AA">日</text>
+    <!-- Row 1: Jan 1-3 Holiday -->
+    <rect x="184" y="10" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="204" y="24" font-weight="700" fill="#C82820">1</text><text x="204" y="36" font-size="9" fill="#C82820">休</text>
+    <rect x="230" y="10" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="250" y="24" font-weight="700" fill="#C82820">2</text><text x="250" y="36" font-size="9" fill="#C82820">休</text>
+    <rect x="276" y="10" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="296" y="24" font-weight="700" fill="#C82820">3</text><text x="296" y="36" font-size="9" fill="#C82820">休</text>
+    <!-- Row 5: Jan 31 Makeup -->
+    <text x="20" y="128" fill="#52525B">25</text><text x="66" y="128" fill="#52525B">26</text><text x="112" y="128" fill="#52525B">27</text><text x="158" y="128" fill="#52525B">28</text><text x="204" y="128" fill="#52525B">29</text><text x="250" y="128" fill="#A1A1AA">30</text>
+    <rect x="276" y="112" width="40" height="30" fill="#B45309" fill-opacity="0.12"/><text x="296" y="126" font-weight="700" fill="#B45309">31</text><text x="296" y="138" font-size="9" fill="#B45309">班</text>
+  </g>
+
+  <!-- Feb 2027 -->
+  <rect x="458" y="424" width="364" height="218" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="480" y="452" class="sans" font-size="14" font-weight="700" fill="#111315">2 月</text>
+  <text x="800" y="452" text-anchor="end" class="mono" font-size="11" fill="#A1A1AA">2027.02</text>
+  <line x1="480" y1="464" x2="800" y2="464" stroke="#F4F4F5"/>
+  <g transform="translate(480, 486)" class="mono" font-size="11" text-anchor="middle">
+    <text x="20" y="0" fill="#71717A">一</text><text x="66" y="0" fill="#71717A">二</text><text x="112" y="0" fill="#71717A">三</text><text x="158" y="0" fill="#71717A">四</text><text x="204" y="0" fill="#71717A">五</text><text x="250" y="0" fill="#A1A1AA">六</text><text x="296" y="0" fill="#A1A1AA">日</text>
+    <text x="20" y="26" fill="#52525B">1</text><text x="66" y="26" fill="#52525B">2</text><text x="112" y="26" fill="#52525B">3</text><text x="158" y="26" fill="#52525B">4</text>
+    <rect x="184" y="10" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="204" y="24" font-weight="700" fill="#C82820">5</text><text x="204" y="36" font-size="9" fill="#C82820">休</text>
+    <rect x="230" y="10" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="250" y="24" font-weight="700" fill="#C82820">6</text><text x="250" y="36" font-size="9" fill="#C82820">休</text>
+    <rect x="276" y="10" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="296" y="24" font-weight="700" fill="#C82820">7</text><text x="296" y="36" font-size="9" fill="#C82820">休</text>
+    <!-- Row 2 -->
+    <rect x="0" y="46" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="20" y="60" font-weight="700" fill="#C82820">8</text><text x="20" y="72" font-size="9" fill="#C82820">休</text>
+    <rect x="46" y="46" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="66" y="60" font-weight="700" fill="#C82820">9</text><text x="66" y="72" font-size="9" fill="#C82820">休</text>
+    <rect x="92" y="46" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="112" y="60" font-weight="700" fill="#C82820">10</text><text x="112" y="72" font-size="9" fill="#C82820">休</text>
+    <rect x="138" y="46" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="158" y="60" font-weight="700" fill="#C82820">11</text><text x="158" y="72" font-size="9" fill="#C82820">休</text>
+    <rect x="184" y="46" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="204" y="60" font-weight="700" fill="#C82820">12</text><text x="204" y="72" font-size="9" fill="#C82820">休</text>
+    <text x="250" y="62" fill="#A1A1AA">13</text>
+    <rect x="276" y="46" width="40" height="30" fill="#0F766E" fill-opacity="0.14"/><text x="296" y="60" font-weight="700" fill="#0F766E">14</text><text x="296" y="72" font-size="9" fill="#0F766E">拼</text>
+  </g>
+
+  <!-- Oct 2027 -->
+  <rect x="844" y="424" width="364" height="218" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="866" y="452" class="sans" font-size="14" font-weight="700" fill="#111315">10 月</text>
+  <text x="1186" y="452" text-anchor="end" class="mono" font-size="11" fill="#A1A1AA">2027.10</text>
+  <line x1="866" y1="464" x2="1186" y2="464" stroke="#F4F4F5"/>
+  <g transform="translate(866, 486)" class="mono" font-size="11" text-anchor="middle">
+    <text x="20" y="0" fill="#71717A">一</text><text x="66" y="0" fill="#71717A">二</text><text x="112" y="0" fill="#71717A">三</text><text x="158" y="0" fill="#71717A">四</text><text x="204" y="0" fill="#71717A">五</text><text x="250" y="0" fill="#A1A1AA">六</text><text x="296" y="0" fill="#A1A1AA">日</text>
+    <rect x="184" y="10" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="204" y="24" font-weight="700" fill="#C82820">1</text><text x="204" y="36" font-size="9" fill="#C82820">休</text>
+    <rect x="230" y="10" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="250" y="24" font-weight="700" fill="#C82820">2</text><text x="250" y="36" font-size="9" fill="#C82820">休</text>
+    <rect x="276" y="10" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="296" y="24" font-weight="700" fill="#C82820">3</text><text x="296" y="36" font-size="9" fill="#C82820">休</text>
+    <rect x="0" y="46" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="20" y="60" font-weight="700" fill="#C82820">4</text><text x="20" y="72" font-size="9" fill="#C82820">休</text>
+    <rect x="46" y="46" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="66" y="60" font-weight="700" fill="#C82820">5</text><text x="66" y="72" font-size="9" fill="#C82820">休</text>
+    <rect x="92" y="46" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="112" y="60" font-weight="700" fill="#C82820">6</text><text x="112" y="72" font-size="9" fill="#C82820">休</text>
+    <rect x="138" y="46" width="40" height="30" fill="#C82820" fill-opacity="0.11"/><text x="158" y="60" font-weight="700" fill="#C82820">7</text><text x="158" y="72" font-size="9" fill="#C82820">休</text>
+    <rect x="184" y="46" width="40" height="30" fill="#0F766E" fill-opacity="0.14"/><text x="204" y="60" font-weight="700" fill="#0F766E">8</text><text x="204" y="72" font-size="9" fill="#0F766E">拼</text>
+    <rect x="230" y="46" width="40" height="30" fill="#0F766E" fill-opacity="0.14"/><text x="250" y="60" font-weight="700" fill="#0F766E">9</text><text x="250" y="72" font-size="9" fill="#0F766E">拼</text>
+    <text x="296" y="62" fill="#A1A1AA">10</text>
+  </g>
+</svg>

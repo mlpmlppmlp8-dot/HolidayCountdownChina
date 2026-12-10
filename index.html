@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>假刻 — 中国法定节假日倒计时神器</title>
+    <meta
+      name="description"
+      content="高性能、零抖动的中国法定节假日实时倒计时神器，涵盖 2025–2028 放假与调休补班日历、年假拼假攻略、下班周末脉冲倒计时与 .ics 日历一键导出。"
+    />
+    <meta property="og:title" content="假刻 — 中国法定节假日倒计时神器" />
+    <meta
+      property="og:description"
+      content="2025–2028 中国法定节假日实时滚轮倒计时、调休补班全景日历、智能年假拼假计算器与 .ics 日历导出。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('jiake-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F7F5] text-[#111315] dark:bg-[#0B0D10] dark:text-[#F2F3F5] antialiased selection:bg-[#C82820]/15 selection:text-[#C82820]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
